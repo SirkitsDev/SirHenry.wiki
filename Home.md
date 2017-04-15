@@ -4,7 +4,7 @@
 
 >**Sir Henry - [SUR - 'henri] or Sir H - [SUR - eych]** <br>
 >_noun_ <br>
->A customizable modular robot driven by open source code running on a Arduino. Mostly used as a tool to start dreaming <br>
+>A customizable modular robot driven by open source code running on an Arduino. Mostly used as a tool to start dreaming <br>
 
 
 
@@ -15,6 +15,6 @@ If you pick up any issues with the code or wiki, submit a new issue on the [Issu
 
 ## Wiki Sections
 
-- Library Documentation
-- Example Sketches
-- Sir H Setup and Calibration
+- [Library Documentation](https://github.com/SirkitsDev/SirHenry/wiki/Library-Documentation)
+- [Example Sketches](https://github.com/SirkitsDev/SirHenry/wiki/Example-Sketches)
+- [Sir H Setup and Calibration](https://github.com/SirkitsDev/SirHenry/wiki/Sir-H-Setup-and-Calibration)
