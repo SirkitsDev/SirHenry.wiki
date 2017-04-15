@@ -1,3 +1,20 @@
-Welcome to the SirHenry wiki!
+# Welcome to the Sir Henry (Sir H) wiki!
 
-![](https://fb-s-b-a.akamaihd.net/h-ak-xpl1/v/t1.0-9/17884503_1205068522948664_6831541170270634224_n.jpg?oh=481426f69f69a1e1c73436803f033dc3&oe=598D2B7B&__gda__=1498923208_9085f5688e4c5b344cdf76ce11f3ad75)
+
+
+>**Sir Henry - [SUR - 'henri] or Sir H - [SUR - eych]** <br>
+>_noun_ <br>
+>A customizable modular robot driven by open source code running on a Arduino. Mostly used as a tool to start dreaming <br>
+
+
+
+<br> Here you will find information regarding the library contents itself, as well as how to setup and use the library on your Sir H. If you have any questions, suggestions or just want to mingle with the community, head on over to our Forum (coming soon). 
+
+If you pick up any issues with the code or wiki, submit a new issue on the [Issues](https://github.com/SirkitsDev/SirHenry/issues) page.<br><br>
+
+
+## Wiki Sections
+
+- Library Documentation
+- Example Sketches
+- Sir H Setup and Calibration
