@@ -17,4 +17,5 @@ If you pick up any issues with the code or wiki, submit a new issue on the [Issu
 
 - [Library Documentation](https://github.com/SirkitsDev/SirHenry/wiki/Library-Documentation)
 - [Example Sketches](https://github.com/SirkitsDev/SirHenry/wiki/Example-Sketches)
+- [Setup Arduino IDE](https://github.com/SirkitsDev/SirHenry/wiki/Setup-Arduino-IDE)
 - [Sir H Setup and Calibration](https://github.com/SirkitsDev/SirHenry/wiki/Sir-H-Setup-and-Calibration)
