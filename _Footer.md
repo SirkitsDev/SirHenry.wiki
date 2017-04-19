@@ -1,1 +1,1 @@
-_Created @ 2017 - by [Cobus Truter](https://github.com/ctruter) and [Sir Kits](http://www.sirkits.co.za)_
+_Created @ 2017 - by [Cobus Truter](https://github.com/ctruter)
